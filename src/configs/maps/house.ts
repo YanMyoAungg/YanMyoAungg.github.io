@@ -57,7 +57,7 @@ export const house = {
               title: "About Me",
               textLines: [
                 "My name is Yan Myo Aung and I'm a Full-Stack Developer from Myanmar.",
-                "I have over two years of professional experience building modern web applications. Currently working as a Frontend Developer at PassionGeek, I specialize in React, Next.js, and TypeScript, and I'm equally passionate about backend engineering with NestJS and PostgreSQL.",
+                "I have over two years of professional experience building modern web applications. Currently working as a Frontend Developer at PG Myanmar, I specialize in React, Next.js, and TypeScript, and I'm equally passionate about backend engineering with NestJS and PostgreSQL.",
               ],
             },
             {

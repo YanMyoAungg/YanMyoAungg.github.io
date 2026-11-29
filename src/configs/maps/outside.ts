@@ -294,17 +294,18 @@ export const outside = {
           events: [
             {
               type: "interactionBox",
-              title: "PassionGeek (Feb 2026 - Present)",
+              title: "PG Myanmar (Feb 2026 - Present)",
               textLines: [
-                `PassionGeek is a software company focused on building modern digital solutions and applications.`,
-                `As a Frontend Developer at PassionGeek, I develop modern web applications using React, Next.js, and TypeScript while collaborating closely with backend engineers and designers.`,
+                `PG Myanmar is a software company focused on building modern digital solutions and applications.`,
+                `As a Frontend Developer at PG Myanmar, I develop modern web applications using React, Next.js, and TypeScript while collaborating closely with backend engineers and designers.`,
               ],
             },
             {
               type: "interactionBox",
-              title: "PassionGeek (Feb 2026 - Present)",
+              title: "PG Myanmar (Feb 2026 - Present)",
               textLines: [
                 `My focus is on building responsive user interfaces, integrating APIs, improving application performance, and delivering production-ready features that drive value for the business.`,
+                `The boss here suck!`,
               ],
             },
           ],

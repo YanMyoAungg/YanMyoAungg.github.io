@@ -23,7 +23,7 @@ interface ProfileData {
 const MAPS_DIR = path.join(PROJECT_ROOT, 'src', 'configs', 'maps');
 const OUTPUT_FILE = path.join(PROJECT_ROOT, 'src', 'configs', 'profile.json');
 
-const COMPANY_NAMES = ['PassionGeek', 'G-Next', 'Host Myanmar'];
+const COMPANY_NAMES = ['PG Myanmar', 'G-Next', 'Host Myanmar'];
 
 function readFileAsText(filePath: string): string {
   return fs.readFileSync(filePath, 'utf-8');
